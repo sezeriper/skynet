@@ -1,0 +1,3 @@
+[submodule "jsbgym_lib"]
+	path = jsbgym_lib
+	url = https://github.com/sezeriper/jsbgym.git
